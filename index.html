@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anas | Portfolio</title>
+  <!-- Fonts and Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style.css">
+<link rel="Icon" href="website.png" type="img/png">
+
+</head>
+<body>
+
+  
+  <header>
+    <nav>
+      <h1>Portfolio.</h1>
+      <div class="nav-toggle" onclick="toggleMenu()">☰</div>
+      <ul id="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#frontend-projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- NEW Hero Section -->
+  <section id="hero">
+    <div class="hero-text">
+      <h3>Anas</h3>
+      <h3> I'm a <span class="accent">Frontend Developer</span></h3>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Culpa nulla, mollitia ab, 
+        aliquam dolorum dicta tempora sit corporis soluta maxime non, beatae asperiores sapiente. Necessitatibus.</p>
+      <div class="hero-socials">
+     <a href="https://www.instagram.com/"><img src="instragam.PNG"></a>
+     <a href="https://pk.linkedin.com/"><img src="linkdin.PNG"></a>
+     <a href="https://www.facebook.com/"><img src="Captur.PNG"></a>
+      <a href="https://x.com/"><img src="TWITTER.PNG"></a>
+      </div>
+      <button class="cv-btn">Download CV</button>
+    </div>
+    <div class="hero-image">
+      <img src="anas.jpg" alt="Mark Junior" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="animate">
+    <h2>About Me</h2>
+    <p>My name is Anas, I am 12 years old and I read in class 8. I am a Front‑end & Back‑end developer.</p>
+  </section>
+
+  <!-- FRONT‑END PROJECTS -->
+  <section id="frontend-projects" class="animate">
+    <h2>Front‑end Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Currency Converter</h3>
+        <p>A tool that helps you convert the value of one currency into another based on the latest exchange rate.</p>
+        <img src="curr.PNG" alt="Currency Converter" />
+      </div>
+      <div class="project-card">
+        <h3>Tic Tac Toe</h3>
+        <p>A simple and classic two‑player game, usually played on a 3×3 grid.</p>
+        <img src="tic1.PNG" alt="Tic Tac Toe Game" />
+      </div>
+      <div class="project-card">
+        <h3>Stone, Paper & Scissors Game</h3>
+        <p>The Stone, Paper & Scissors Game, commonly known as Rock, Paper, Scissors, is a simple hand game typically played by two people. It's often used to make quick decisions or resolve disputes without conflict.</p>
+        <img src="stone.PNG" alt="Stone Paper Scissors Game" />
+      </div>
+    </div>
+  </section>
+
+  <!-- BACK‑END PROJECTS -->
+  <section id="backend-projects" class="animate">
+    <h2>Back‑end Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Python Test Application</h3>
+        <p>This is a network communication control interface designed to connect to and manage remote devices or terminals over a local network. It allows users to configure device addresses, establish communication via IP and port settings, send and receive data, monitor real-time values (telemetry), and track communication status including errors<p> message counts.</p></p>
+        <img src="Capture.PNG" alt="Python Test App" />
+      </div>
+      <div class="project-card">
+        <h3>Python Calculator</h3>
+        <p>A program written in Python that performs basic math operations like add, subtract, multiply, and divide.</p>
+        <img src="cal.PNG" alt="Python Calculator" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="animate">
+    <h2>Contact Me</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Anas | Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+  
+
+</body>
+</html>
